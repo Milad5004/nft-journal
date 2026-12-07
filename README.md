@@ -16,7 +16,3 @@ No code, just notes and ideas ✍️
 erer
 ✨ Web3 is about creativity, community, and ownership.!!666
 
-dsds
-tytrydsfds
-gfgfdg
-klkl
